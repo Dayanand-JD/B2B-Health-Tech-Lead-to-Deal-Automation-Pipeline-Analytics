@@ -1,0 +1,273 @@
+Account_Key,Company_Name,Payer_Segment,Covered_Lives,Lead_Tier,Region
+ACC-10001,Cornerstone Integrated Health,Medicaid,86808,Tier 3,East
+ACC-10002,Atlantic Medicare Partners,Medicaid,480977,Tier 2,East
+ACC-10003,Reliance Integrated Health,ACO/IDN,89972,Tier 3,West
+ACC-10004,Aegis Care Network,ACO/IDN,154440,Tier 2,East
+ACC-10005,Covenant Care Network,Commercial,120286,Tier 2,Central
+ACC-10006,Atlantic Medicaid Solutions,Medicare Advantage,343632,Tier 2,Central
+ACC-10007,Clearview Medicaid Solutions,Medicare Advantage,1652031,Tier 1,West
+ACC-10008,HealthFirst Care Network,Commercial,867793,Tier 1,East
+ACC-10009,Pacific Care Network,Medicaid,467114,Tier 2,West
+ACC-10010,Unity Health Plan,Medicaid,882503,Tier 1,East
+ACC-10011,Reliance Benefit Group,Medicaid,1318513,Tier 1,Central
+ACC-10012,Silverline Medicare Partners,Medicare Advantage,247398,Tier 2,Central
+ACC-10013,Heartland Integrated Health,Commercial,606412,Tier 1,West
+ACC-10014,Centennial Care Network,Medicaid,207461,Tier 2,East
+ACC-10015,Centennial Integrated Health,Medicare Advantage,573440,Tier 1,East
+ACC-10016,Summit Medicare Partners,Commercial,299111,Tier 2,West
+ACC-10017,Cornerstone ACO Collaborative,ACO/IDN,176397,Tier 2,West
+ACC-10018,Integrity Medicaid Solutions,Medicare Advantage,409316,Tier 2,Central
+ACC-10019,Reliance Health Alliance,Medicaid,2360734,Tier 1,East
+ACC-10020,Solstice Medicaid Solutions,Commercial,140839,Tier 2,East
+ACC-10021,MetroCare Medicare Partners,Medicare Advantage,1742778,Tier 1,Central
+ACC-10022,MetroCare Integrated Health,ACO/IDN,89929,Tier 3,West
+ACC-10023,Beacon Integrated Health,ACO/IDN,47064,Tier 3,East
+ACC-10024,Centennial Health Plan,Medicaid,52404,Tier 3,East
+ACC-10025,Liberty Medicare Partners,Commercial,49998,Tier 3,Central
+ACC-10026,HealthFirst Medicaid Solutions,Commercial,45407,Tier 3,East
+ACC-10027,Apex Medicare Partners,Medicaid,2011542,Tier 1,West
+ACC-10028,Keystone Care Network,ACO/IDN,32237,Tier 3,East
+ACC-10029,Clearview Health Plan,Commercial,86901,Tier 3,Central
+ACC-10030,MetroCare ACO Collaborative,Medicaid,55661,Tier 3,West
+ACC-10031,Cornerstone Medicaid Solutions,Commercial,160483,Tier 2,West
+ACC-10032,Summit Integrated Health,Medicare Advantage,86721,Tier 3,West
+ACC-10033,Apex Integrated Health,Medicaid,289472,Tier 2,East
+ACC-10034,OptimaPlan Medicare Partners,Commercial,393989,Tier 2,West
+ACC-10035,Atlantic ACO Collaborative,Medicaid,2419036,Tier 1,East
+ACC-10036,Horizon Medicaid Solutions,ACO/IDN,234712,Tier 2,East
+ACC-10037,Harbor Health Alliance,Commercial,1410877,Tier 1,Central
+ACC-10038,Midwest ACO Collaborative,Commercial,540660,Tier 1,West
+ACC-10039,Atlantic Health Alliance,Medicaid,1900407,Tier 1,East
+ACC-10040,Evergreen ACO Collaborative,Medicare Advantage,1865148,Tier 1,East
+ACC-10041,Beacon Health Alliance,Medicaid,466329,Tier 2,East
+ACC-10042,Horizon Integrated Health,Medicare Advantage,60973,Tier 3,East
+ACC-10043,Beacon Benefit Group,Medicare Advantage,26330,Tier 3,Central
+ACC-10044,Sunbelt ACO Collaborative,Commercial,271712,Tier 2,East
+ACC-10045,BlueRidge Medicare Partners,Medicare Advantage,1589298,Tier 1,Central
+ACC-10046,Harbor Medicaid Solutions,Medicare Advantage,64179,Tier 3,East
+ACC-10047,Aegis Health Plan,Medicare Advantage,305519,Tier 2,East
+ACC-10048,Silverline ACO Collaborative,Medicare Advantage,190478,Tier 2,Central
+ACC-10049,OptimaPlan Integrated Health,Commercial,266381,Tier 2,East
+ACC-10050,Pacific Integrated Health,Medicare Advantage,325631,Tier 2,East
+ACC-10051,BlueRidge Health Plan,ACO/IDN,745318,Tier 1,West
+ACC-10052,Cornerstone Benefit Group,Medicare Advantage,2178622,Tier 1,Central
+ACC-10053,Pinnacle Medicare Partners,Medicaid,51373,Tier 3,Central
+ACC-10054,Liberty Medicaid Solutions,Medicare Advantage,1043807,Tier 1,East
+ACC-10055,Centennial Health Alliance,Commercial,27550,Tier 3,West
+ACC-10056,Unity Care Network,Commercial,872518,Tier 1,Central
+ACC-10057,Summit Health Plan,Commercial,1032277,Tier 1,East
+ACC-10058,WellPath Care Network,Medicare Advantage,1878977,Tier 1,East
+ACC-10059,Covenant Medicaid Solutions,Medicare Advantage,1140450,Tier 1,Central
+ACC-10060,Cornerstone Health Alliance,Commercial,423061,Tier 2,East
+ACC-10061,Silverline Benefit Group,Medicare Advantage,1609452,Tier 1,West
+ACC-10062,Sunbelt Medicare Partners,Commercial,27822,Tier 3,West
+ACC-10063,Unity ACO Collaborative,Commercial,301731,Tier 2,East
+ACC-10064,Vanguard Medicare Partners,ACO/IDN,70168,Tier 3,Central
+ACC-10065,Summit ACO Collaborative,Medicare Advantage,372641,Tier 2,Central
+ACC-10066,Meridian ACO Collaborative,Medicaid,358091,Tier 2,East
+ACC-10067,Keystone Medicare Partners,Commercial,348005,Tier 2,East
+ACC-10068,Clearview Medicare Partners,Medicare Advantage,62266,Tier 3,West
+ACC-10069,Pacific Medicaid Solutions,ACO/IDN,45432,Tier 3,West
+ACC-10070,Trillium Medicaid Solutions,Medicare Advantage,159064,Tier 2,East
+ACC-10071,Clearview ACO Collaborative,ACO/IDN,46039,Tier 3,East
+ACC-10072,Solstice Medicare Partners,ACO/IDN,223316,Tier 2,Central
+ACC-10073,Pacific Benefit Group,Medicaid,1445306,Tier 1,Central
+ACC-10074,Pinnacle Benefit Group,Medicare Advantage,90116,Tier 3,Central
+ACC-10075,Heartland ACO Collaborative,Commercial,354656,Tier 2,Central
+ACC-10076,Aegis Benefit Group,Medicare Advantage,1383698,Tier 1,East
+ACC-10077,Vanguard ACO Collaborative,Commercial,1576895,Tier 1,East
+ACC-10078,Atlantic Benefit Group,ACO/IDN,372536,Tier 2,Central
+ACC-10079,Aegis ACO Collaborative,Commercial,1667391,Tier 1,East
+ACC-10080,Harbor Health Plan,Commercial,129402,Tier 2,East
+ACC-10081,OptimaPlan Medicaid Solutions,Commercial,326957,Tier 2,West
+ACC-10082,WellPath Benefit Group,Medicare Advantage,1526805,Tier 1,West
+ACC-10083,Cornerstone Medicare Partners,Medicaid,449710,Tier 2,West
+ACC-10084,HealthFirst Health Alliance,Commercial,659677,Tier 1,Central
+ACC-10085,Evergreen Medicaid Solutions,Medicaid,190061,Tier 2,East
+ACC-10086,CareBridge ACO Collaborative,Medicaid,69172,Tier 3,Central
+ACC-10087,Centennial Medicare Partners,Medicare Advantage,448497,Tier 2,Central
+ACC-10088,Sunbelt Health Alliance,Commercial,446228,Tier 2,West
+ACC-10089,Meridian Integrated Health,Commercial,86623,Tier 3,West
+ACC-10090,Trillium Integrated Health,Medicare Advantage,121867,Tier 2,West
+ACC-10091,Unity Benefit Group,Commercial,447446,Tier 2,Central
+ACC-10092,Integrity Health Alliance,Medicare Advantage,1628653,Tier 1,Central
+ACC-10093,Solstice ACO Collaborative,Medicare Advantage,360852,Tier 2,East
+ACC-10094,HealthFirst Health Plan,Medicare Advantage,81114,Tier 3,East
+ACC-10095,Cornerstone Health Plan,ACO/IDN,58836,Tier 3,East
+ACC-10096,Liberty Benefit Group,Commercial,1718554,Tier 1,Central
+ACC-10097,Apex Medicaid Solutions,ACO/IDN,66500,Tier 3,West
+ACC-10098,Atlantic Health Plan,Medicaid,1253189,Tier 1,East
+ACC-10099,Pinnacle Care Network,Medicaid,83099,Tier 3,West
+ACC-10100,BlueRidge ACO Collaborative,Medicaid,2317085,Tier 1,West
+ACC-10101,Summit Medicaid Solutions,Commercial,1207769,Tier 1,Central
+ACC-10102,Centennial Medicaid Solutions,ACO/IDN,180536,Tier 2,East
+ACC-10103,Trillium Health Plan,Medicare Advantage,58836,Tier 3,West
+ACC-10104,Reliance Medicare Partners,Medicaid,756335,Tier 1,West
+ACC-10105,Reliance Care Network,ACO/IDN,88864,Tier 3,East
+ACC-10106,Heartland Medicare Partners,Medicare Advantage,372664,Tier 2,West
+ACC-10107,BlueRidge Care Network,Medicaid,241820,Tier 2,Central
+ACC-10108,Keystone Medicaid Solutions,Medicaid,272347,Tier 2,East
+ACC-10109,Beacon Health Plan,Medicare Advantage,288098,Tier 2,Central
+ACC-10110,Meridian Health Plan,Medicaid,262511,Tier 2,East
+ACC-10111,Heartland Care Network,Medicaid,389101,Tier 2,East
+ACC-10112,Reliance ACO Collaborative,Medicaid,1870360,Tier 1,East
+ACC-10113,Silverline Health Plan,Medicaid,468373,Tier 2,Central
+ACC-10114,BlueRidge Integrated Health,ACO/IDN,262124,Tier 2,East
+ACC-10115,Unity Integrated Health,Commercial,83689,Tier 3,East
+ACC-10116,Covenant Benefit Group,Medicare Advantage,469839,Tier 2,West
+ACC-10117,Integrity Health Plan,Medicaid,1260708,Tier 1,Central
+ACC-10118,OptimaPlan ACO Collaborative,Medicare Advantage,137791,Tier 2,West
+ACC-10119,Heartland Health Alliance,ACO/IDN,31005,Tier 3,West
+ACC-10120,Cascade Medicaid Solutions,Medicaid,265036,Tier 2,East
+ACC-10121,Pinnacle Health Alliance,Medicare Advantage,313503,Tier 2,West
+ACC-10122,WellPath Health Plan,Medicare Advantage,379119,Tier 2,East
+ACC-10123,CareBridge Health Alliance,Commercial,114052,Tier 2,East
+ACC-10124,Keystone Benefit Group,Commercial,417745,Tier 2,Central
+ACC-10125,Aegis Health Alliance,Medicare Advantage,811306,Tier 1,East
+ACC-10126,CareBridge Medicaid Solutions,Medicaid,301731,Tier 2,West
+ACC-10127,Keystone Health Alliance,Medicaid,267477,Tier 2,Central
+ACC-10128,Evergreen Care Network,Medicare Advantage,1105042,Tier 1,Central
+ACC-10129,Apex ACO Collaborative,Medicare Advantage,40992,Tier 3,West
+ACC-10130,Keystone ACO Collaborative,ACO/IDN,1275617,Tier 1,East
+ACC-10131,Liberty Health Alliance,Medicaid,90751,Tier 3,West
+ACC-10132,Summit Care Network,Commercial,458792,Tier 2,West
+ACC-10133,Heartland Health Plan,ACO/IDN,69957,Tier 3,East
+ACC-10134,Silverline Integrated Health,ACO/IDN,358265,Tier 2,East
+ACC-10135,HealthFirst ACO Collaborative,Medicaid,2143918,Tier 1,Central
+ACC-10136,Aegis Integrated Health,Commercial,1699086,Tier 1,West
+ACC-10137,Harbor Care Network,Medicare Advantage,67647,Tier 3,West
+ACC-10138,Vanguard Care Network,Medicaid,379372,Tier 2,West
+ACC-10139,Liberty Care Network,Medicare Advantage,32784,Tier 3,Central
+ACC-10140,Meridian Medicare Partners,ACO/IDN,83014,Tier 3,West
+ACC-10141,Pacific Medicare Partners,ACO/IDN,408406,Tier 2,East
+ACC-10142,Integrity Care Network,Medicaid,72560,Tier 3,East
+ACC-10143,Harbor Integrated Health,Medicare Advantage,371419,Tier 2,East
+ACC-10144,Pinnacle Integrated Health,Medicaid,2285723,Tier 1,East
+ACC-10145,WellPath Health Alliance,Medicare Advantage,1672058,Tier 1,East
+ACC-10146,Beacon ACO Collaborative,Medicaid,1015691,Tier 1,Central
+ACC-10147,Horizon ACO Collaborative,Medicare Advantage,138041,Tier 2,East
+ACC-10148,Unity Medicaid Solutions,Medicare Advantage,78917,Tier 3,West
+ACC-10149,MetroCare Health Alliance,Commercial,110036,Tier 2,Central
+ACC-10150,Meridian Care Network,Commercial,52758,Tier 3,Central
+ACC-10151,Silverline Care Network,Medicaid,440127,Tier 2,East
+ACC-10152,Covenant ACO Collaborative,Medicaid,1788514,Tier 1,East
+ACC-10153,Meridian Benefit Group,Medicare Advantage,28151,Tier 3,West
+ACC-10154,CareBridge Medicare Partners,Commercial,70968,Tier 3,Central
+ACC-10155,MetroCare Medicaid Solutions,Medicare Advantage,455585,Tier 2,Central
+ACC-10156,BlueRidge Benefit Group,Commercial,1669793,Tier 1,West
+ACC-10157,Cascade Integrated Health,Medicaid,225696,Tier 2,Central
+ACC-10158,Horizon Health Alliance,Medicaid,424624,Tier 2,West
+ACC-10159,Aegis Medicaid Solutions,Medicaid,710815,Tier 1,Central
+ACC-10160,Solstice Health Alliance,Medicare Advantage,45865,Tier 3,West
+ACC-10161,Apex Health Alliance,ACO/IDN,887456,Tier 1,West
+ACC-10162,Midwest Benefit Group,Medicare Advantage,204320,Tier 2,West
+ACC-10163,Centennial Benefit Group,Medicare Advantage,73616,Tier 3,West
+ACC-10164,Cascade Benefit Group,Medicaid,1278424,Tier 1,West
+ACC-10165,HealthFirst Benefit Group,Commercial,301731,Tier 2,Central
+ACC-10166,Integrity Benefit Group,Medicare Advantage,63788,Tier 3,West
+ACC-10167,MetroCare Benefit Group,Medicare Advantage,392076,Tier 2,West
+ACC-10168,Pinnacle Medicaid Solutions,ACO/IDN,77235,Tier 3,East
+ACC-10169,Horizon Care Network,Medicaid,483320,Tier 2,East
+ACC-10170,Midwest Integrated Health,Commercial,1780263,Tier 1,West
+ACC-10171,Midwest Care Network,Medicaid,2185834,Tier 1,Central
+ACC-10172,Harbor ACO Collaborative,ACO/IDN,136768,Tier 2,West
+ACC-10173,WellPath ACO Collaborative,Medicaid,769442,Tier 1,East
+ACC-10174,Apex Benefit Group,ACO/IDN,799779,Tier 1,East
+ACC-10175,Pacific Health Plan,Medicaid,449573,Tier 2,West
+ACC-10176,Heartland Medicaid Solutions,Medicare Advantage,441578,Tier 2,Central
+ACC-10177,Pacific Health Alliance,Medicaid,166711,Tier 2,West
+ACC-10178,Covenant Health Plan,Medicare Advantage,86946,Tier 3,West
+ACC-10179,Horizon Benefit Group,Medicare Advantage,131016,Tier 2,West
+ACC-10180,Beacon Medicaid Solutions,Medicaid,238054,Tier 2,East
+ACC-10181,OptimaPlan Care Network,Medicare Advantage,79534,Tier 3,East
+ACC-10182,Solstice Integrated Health,Medicare Advantage,272138,Tier 2,West
+ACC-10183,Trillium Medicare Partners,Commercial,291920,Tier 2,West
+ACC-10184,Evergreen Benefit Group,Commercial,217111,Tier 2,Central
+ACC-10185,OptimaPlan Benefit Group,Medicaid,1275617,Tier 1,Central
+ACC-10186,Vanguard Benefit Group,Medicare Advantage,2197304,Tier 1,Central
+ACC-10187,Clearview Benefit Group,ACO/IDN,759076,Tier 1,Central
+ACC-10188,Pinnacle ACO Collaborative,Medicaid,1275617,Tier 1,West
+ACC-10189,Horizon Medicare Partners,Medicaid,2407402,Tier 1,East
+ACC-10190,Integrity Medicare Partners,Commercial,440309,Tier 2,Central
+ACC-10191,Cornerstone Care Network,Medicaid,204231,Tier 2,West
+ACC-10192,Evergreen Integrated Health,Medicaid,238395,Tier 2,East
+ACC-10193,Vanguard Health Plan,Medicare Advantage,2169513,Tier 1,West
+ACC-10194,Liberty Health Plan,Medicare Advantage,371223,Tier 2,West
+ACC-10195,Covenant Integrated Health,ACO/IDN,27805,Tier 3,West
+ACC-10196,Solstice Care Network,Medicare Advantage,47848,Tier 3,Central
+ACC-10197,BlueRidge Medicaid Solutions,Medicare Advantage,438412,Tier 2,East
+ACC-10198,Integrity ACO Collaborative,Commercial,199135,Tier 2,East
+ACC-10199,Unity Medicare Partners,Commercial,42973,Tier 3,West
+ACC-10200,Sunbelt Benefit Group,ACO/IDN,362893,Tier 2,Central
+ACC-10201,Trillium Benefit Group,Medicaid,1435758,Tier 1,West
+ACC-10202,CareBridge Benefit Group,Medicaid,2384716,Tier 1,West
+ACC-10203,WellPath Medicaid Solutions,ACO/IDN,159519,Tier 2,East
+ACC-10204,Sunbelt Medicaid Solutions,Medicaid,1633209,Tier 1,West
+ACC-10205,Midwest Medicaid Solutions,Medicare Advantage,145283,Tier 2,Central
+ACC-10206,Liberty Integrated Health,ACO/IDN,291229,Tier 2,West
+ACC-10207,Aegis Medicare Partners,Commercial,66421,Tier 3,East
+ACC-10208,Midwest Health Plan,Commercial,295659,Tier 2,Central
+ACC-10209,CareBridge Health Plan,Commercial,599255,Tier 1,Central
+ACC-10210,OptimaPlan Health Plan,Medicaid,1935188,Tier 1,East
+ACC-10211,Cascade Care Network,Medicare Advantage,728558,Tier 1,West
+ACC-10212,Apex Health Plan,Medicaid,433026,Tier 2,Central
+ACC-10213,CareBridge Care Network,ACO/IDN,23967,Tier 3,Central
+ACC-10214,Atlantic Care Network,Medicare Advantage,365975,Tier 2,Central
+ACC-10215,Horizon Health Plan,ACO/IDN,726399,Tier 1,East
+ACC-10216,Midwest Health Alliance,Medicaid,301731,Tier 2,Central
+ACC-10217,Apex Care Network,Medicare Advantage,1066781,Tier 1,West
+ACC-10218,Vanguard Integrated Health,Commercial,43494,Tier 3,East
+ACC-10219,Trillium Health Alliance,Medicare Advantage,870455,Tier 1,East
+ACC-10220,WellPath Integrated Health,Commercial,435823,Tier 2,East
+ACC-10221,Vanguard Medicaid Solutions,Commercial,111322,Tier 2,Central
+ACC-10222,Cascade Medicare Partners,Medicare Advantage,383903,Tier 2,East
+ACC-10223,Integrity Integrated Health,Medicaid,65983,Tier 3,West
+ACC-10224,CareBridge Integrated Health,Medicare Advantage,67493,Tier 3,West
+ACC-10225,Solstice Health Plan,Medicare Advantage,25432,Tier 3,East
+ACC-10226,Pacific ACO Collaborative,Commercial,39301,Tier 3,West
+ACC-10227,Midwest Medicare Partners,Medicare Advantage,1350199,Tier 1,East
+ACC-10228,Liberty ACO Collaborative,Commercial,276022,Tier 2,East
+ACC-10229,Clearview Care Network,Medicare Advantage,2088442,Tier 1,East
+ACC-10230,Unity Health Alliance,Medicaid,460557,Tier 2,East
+ACC-10231,Sunbelt Integrated Health,ACO/IDN,534135,Tier 1,East
+ACC-10232,Trillium ACO Collaborative,Commercial,537423,Tier 1,East
+ACC-10233,Pinnacle Health Plan,Commercial,400350,Tier 2,East
+ACC-10234,Cascade Health Alliance,ACO/IDN,656159,Tier 1,East
+ACC-10235,Clearview Integrated Health,ACO/IDN,47258,Tier 3,Central
+ACC-10236,Cascade ACO Collaborative,ACO/IDN,250608,Tier 2,East
+ACC-10237,Beacon Care Network,Medicaid,1596549,Tier 1,West
+ACC-10238,Vanguard Health Alliance,Medicare Advantage,283073,Tier 2,West
+ACC-10239,Harbor Benefit Group,Medicare Advantage,148401,Tier 2,Central
+ACC-10240,Covenant Medicare Partners,Commercial,1275617,Tier 1,Central
+ACC-10241,Cascade Health Plan,Commercial,711730,Tier 1,East
+ACC-10242,MetroCare Care Network,Commercial,243364,Tier 2,East
+ACC-10243,Keystone Health Plan,Medicaid,190279,Tier 2,East
+ACC-10244,Atlantic Integrated Health,ACO/IDN,231441,Tier 2,East
+ACC-10245,Silverline Medicaid Solutions,ACO/IDN,408857,Tier 2,Central
+ACC-10246,Meridian Medicaid Solutions,Medicare Advantage,473178,Tier 2,West
+ACC-10247,Beacon Medicare Partners,Medicare Advantage,1777269,Tier 1,Central
+ACC-10248,Harbor Medicare Partners,Medicare Advantage,1988086,Tier 1,East
+ACC-10249,Clearview Health Alliance,Medicare Advantage,341537,Tier 2,East
+ACC-10250,Meridian Health Alliance,Medicare Advantage,1275617,Tier 1,East
+ACC-10251,Keystone Integrated Health,ACO/IDN,817048,Tier 1,East
+ACC-10252,Summit Health Alliance,Commercial,313292,Tier 2,East
+ACC-10253,Silverline Health Alliance,Medicaid,1338617,Tier 1,West
+ACC-10254,Reliance Medicaid Solutions,Commercial,448639,Tier 2,East
+ACC-10255,Centennial ACO Collaborative,Commercial,1782449,Tier 1,Central
+ACC-10256,MetroCare Health Plan,Commercial,278233,Tier 2,East
+ACC-10257,Trillium Care Network,Medicare Advantage,1105535,Tier 1,Central
+ACC-10258,Summit Benefit Group,Commercial,73390,Tier 3,Central
+ACC-10259,Evergreen Health Plan,ACO/IDN,367000,Tier 2,Central
+ACC-10260,Evergreen Health Alliance,Medicare Advantage,188566,Tier 2,East
+ACC-10261,BlueRidge Health Alliance,Medicare Advantage,72114,Tier 3,East
+ACC-10262,Solstice Benefit Group,Medicare Advantage,311586,Tier 2,West
+ACC-10263,Reliance Health Plan,Medicare Advantage,691556,Tier 1,East
+ACC-10264,OptimaPlan Health Alliance,Commercial,962591,Tier 1,Central
+ACC-10265,Covenant Health Alliance,Medicare Advantage,301731,Tier 2,Central
+ACC-10266,Evergreen Medicare Partners,Medicaid,923168,Tier 1,East
+ACC-10267,Sunbelt Health Plan,Commercial,1666383,Tier 1,East
+ACC-10268,Sunbelt Care Network,Commercial,221858,Tier 2,East
+ACC-10269,WellPath Medicare Partners,ACO/IDN,179373,Tier 2,East
+ACC-10270,Heartland Benefit Group,ACO/IDN,20956,Tier 3,East
+ACC-10271,HealthFirst Medicare Partners,Medicare Advantage,68471,Tier 3,Central
+ACC-10272,HealthFirst Integrated Health,Commercial,50981,Tier 3,Central

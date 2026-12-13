@@ -1,0 +1,13 @@
+Campaign_ID,Campaign_Name,UTM_Source,Start_Date,End_Date,Spend_USD
+CMP-101,HIMSS 2025 Global Health Booth,HIMSS/AHIP Event,2025-03-01,2025-03-15,115000
+CMP-102,AHIP Medicare & Medicaid Summit 2025,HIMSS/AHIP Event,2025-06-05,2025-06-20,95000
+CMP-103,HIMSS 2026 Population Health Pavilion,HIMSS/AHIP Event,2026-03-05,2026-03-20,125000
+CMP-104,CMS Star Ratings 2026 Playbook Webinar,Webinar,2025-04-10,2025-05-30,28000
+CMP-105,Prior Auth Automation & CMS-0057-F Live,Webinar,2025-09-01,2025-11-15,32000
+CMP-106,HEDIS Care-Gap Closure Executive Roundtable,Webinar,2026-02-01,2026-04-30,35000
+CMP-107,Inbound Website Live Demo Request,Organic Demo,2025-01-01,2026-09-30,42000
+CMP-108,CMS HRRP Penalty Calculator Tool,Organic Demo,2025-07-01,2026-09-30,26000
+CMP-109,LinkedIn ABM - Payer C-Suite Q1-Q4 2025,LinkedIn Ads,2025-01-15,2025-12-31,78000
+CMP-110,LinkedIn ABM - MA & Medicaid Directors 2026,LinkedIn Ads,2026-01-10,2026-09-30,64000
+CMP-111,Outbound Enterprise SDR Account Blitz 2025,Outbound,2025-01-01,2025-12-31,52000
+CMP-112,Outbound ACO/IDN Care Transitions 2026,Outbound,2026-01-01,2026-09-30,48000

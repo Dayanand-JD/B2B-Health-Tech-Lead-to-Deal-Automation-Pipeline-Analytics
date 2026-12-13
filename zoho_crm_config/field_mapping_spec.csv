@@ -1,0 +1,15 @@
+Module,Field_Label,API_Name,Data_Type,Required,Picklist_Values_Or_Format,Conversion_Mapping_Target,Business_Purpose
+Leads,Payer Segment,Payer_Segment,Picklist,Yes,"Medicare Advantage; Medicaid; Commercial; ACO/IDN",Accounts.Payer_Segment,Classifies prospect payer line of business for scoring and territory routing
+Leads,Covered Lives,Covered_Lives,Integer,No,"Positive Integer (e.g., 500000)",Accounts.Covered_Lives,Determines enterprise tiering and ACV sizing
+Leads,Lead Tier,Lead_Tier,Picklist,Yes,"Tier 1; Tier 2; Tier 3",Accounts.Account_Tier,Drives Enterprise vs Commercial SDR routing rules
+Leads,Buying Role,Buying_Role,Picklist,Yes,"Executive Sponsor (VP/C-Suite); Clinical Director; IT/Compliance; End User",Contacts.Buying_Role,Weights stakeholder authority in Lead Scoring model
+Leads,Estimated ACV,Estimated_ACV,Currency,No,"USD Currency ($)",Deals.Amount,Seeds initial Deal pipeline forecast value upon SQL conversion
+Leads,UTM Campaign Source,UTM_Source,Picklist,Yes,"HIMSS/AHIP Event; Webinar; Organic Demo; LinkedIn Ads; Outbound",Deals.Lead_Source,Enables multi-channel pipeline ROI and Cost-per-SQL attribution
+Leads,Demo Requested,Demo_Requested,Checkbox,No,"Boolean (True/False)",N/A,High-intent behavioral trigger (+30 pts in Zoho Scoring Rules)
+Leads,Content Engaged,Content_Engaged,Checkbox,No,"Boolean (True/False)",N/A,Mid-intent behavioral signal (+10 pts for Webinar/Whitepaper)
+Leads,First Response Time,First_Response_Time,DateTime,No,"YYYY-MM-DD HH:MM:SS",Deals.Lead_First_Response,Stamped on first SDR call/email to compute Speed-to-Lead hours
+Leads,SLA Breach Flag,SLA_Breach_Flag,Checkbox,No,"Boolean (Auto-updated by Workflow)",Reporting / Audit,Flags MQLs untouched >24 hours for Sales Ops Manager escalation
+Deals,Primary Pain Point,Primary_Pain_Point,Picklist,Blueprint (Discovery),"HEDIS Star Rating Drop; Prior Auth Delays; 30-Day Readmission Penalties; Care Manager Caseload Bottleneck; SDOH Stratification Gaps; Legacy UM System Migration",N/A,Mandatory exit criterion before advancing from Qualification to Discovery
+Deals,HIPAA Security Attached,HIPAA_Security_Attached,Checkbox,Blueprint (RFP),"Boolean (True/False)",N/A,Mandatory compliance gate before entering RFP / Security Review
+Deals,Closed Lost Reason,Closed_Lost_Reason,Picklist,Blueprint (Closed Lost),"Price; Competitor; No Budget; Regulatory Delay; Feature Gap",N/A,Enforces structured win/loss intelligence before closing out deals
+Deals,Competitor,Competitor,Picklist,Blueprint (Closed Lost),"HealthEdge; Epic Healthy Planet; Arcadia; Innovaccer; In-House Build",N/A,Tracks competitive displacement rates across healthcare payer deals

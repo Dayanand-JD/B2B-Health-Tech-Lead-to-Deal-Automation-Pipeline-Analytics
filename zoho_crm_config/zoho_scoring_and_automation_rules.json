@@ -1,0 +1,194 @@
+{
+  "organization": "VantaCare Health Solutions",
+  "crm_edition": "Zoho CRM Enterprise",
+  "scoring_rules": {
+    "module": "Leads",
+    "thresholds": {
+      "Raw_Nurture": "0 to 39",
+      "MQL_Standard": "40 to 69",
+      "High_Intent_MQL": "70+"
+    },
+    "rules": [
+      {
+        "category": "Firmographic",
+        "field": "Covered_Lives",
+        "operator": ">=",
+        "value": 500000,
+        "points": 25
+      },
+      {
+        "category": "Firmographic",
+        "field": "Payer_Segment",
+        "operator": "in",
+        "value": [
+          "Medicare Advantage",
+          "Medicaid"
+        ],
+        "points": 15
+      },
+      {
+        "category": "Persona",
+        "field": "Buying_Role",
+        "operator": "equals",
+        "value": "Executive Sponsor (VP/C-Suite)",
+        "points": 20
+      },
+      {
+        "category": "Persona",
+        "field": "Buying_Role",
+        "operator": "in",
+        "value": [
+          "Clinical Director",
+          "IT/Compliance"
+        ],
+        "points": 10
+      },
+      {
+        "category": "Behavioral",
+        "field": "Demo_Requested",
+        "operator": "equals",
+        "value": true,
+        "points": 30
+      },
+      {
+        "category": "Behavioral",
+        "field": "Content_Engaged",
+        "operator": "equals",
+        "value": true,
+        "points": 10
+      },
+      {
+        "category": "Disqualifier",
+        "field": "Email",
+        "operator": "contains",
+        "value": [
+          "@gmail.com",
+          "@yahoo.com",
+          "@hotmail.com"
+        ],
+        "points": -25
+      }
+    ]
+  },
+  "assignment_rules": [
+    {
+      "rule_order": 1,
+      "name": "Tier 1 Enterprise - East/Central",
+      "criteria": "Lead_Tier == 'Tier 1' AND Region IN ('East', 'Central')",
+      "assignment": "Round Robin: REP-001 (Elena Rostova), REP-003 (Priya Nair)"
+    },
+    {
+      "rule_order": 2,
+      "name": "Tier 1 Enterprise - West",
+      "criteria": "Lead_Tier == 'Tier 1' AND Region == 'West'",
+      "assignment": "Round Robin: REP-002 (Marcus Vance), REP-004 (David Chen)"
+    },
+    {
+      "rule_order": 3,
+      "name": "Tier 2 & Tier 3 Commercial Pool",
+      "criteria": "Lead_Tier IN ('Tier 2', 'Tier 3')",
+      "assignment": "Round Robin: REP-005, REP-006, REP-007, REP-008"
+    }
+  ],
+  "workflow_rules": [
+    {
+      "name": "WF-01: Auto-Promote & Instant MQL Task",
+      "module": "Leads",
+      "trigger": "On Create or Edit when Score >= 40 AND Lead_Status == 'Raw - Nurture'",
+      "instant_actions": [
+        "Field Update: Lead_Status = 'MQL - Working'",
+        "Create Task: 'Initial MQL Discovery Outreach' (Priority: High, Due: Created_Time + 24 Hours)",
+        "Send Email Alert: Assigned Lead Owner"
+      ]
+    },
+    {
+      "name": "WF-02: 24-Hour Speed-to-Lead SLA Escalation",
+      "module": "Leads",
+      "trigger": "On Create or Edit when Lead_Status == 'MQL - Working'",
+      "scheduled_actions": [
+        {
+          "delay": "24 Hours after Rule Trigger Time",
+          "recheck_condition": "First_Response_Time IS EMPTY AND Lead_Status == 'MQL - Working'",
+          "actions": [
+            "Field Update: SLA_Breach_Flag = True",
+            "Send Escalation Email: Laura Jenkins (Sales Ops Manager - REP-009)",
+            "Create Escalation Task assigned to Sales Ops Manager"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WF-03: Closed Won CS Handoff",
+      "module": "Deals",
+      "trigger": "On Edit when Stage changes to 'Closed Won'",
+      "instant_actions": [
+        "Create Task for Implementation Team: 'Initiate Payer Onboarding & HIPAA BAA Kickoff'",
+        "Send Win Notification to VP Sales (REP-010)"
+      ]
+    }
+  ],
+  "deal_blueprint": {
+    "name": "Enterprise B2B Health-Tech Deal Governance",
+    "module": "Deals",
+    "field": "Stage",
+    "stages": [
+      {
+        "stage": "Qualification",
+        "probability": 15,
+        "next_transition": "Advance to Discovery",
+        "mandatory_during_fields": [
+          "Primary_Pain_Point",
+          "Payer_Segment",
+          "Amount"
+        ]
+      },
+      {
+        "stage": "Discovery",
+        "probability": 30,
+        "next_transition": "Schedule Solution Demo",
+        "mandatory_during_fields": [
+          "Contact_Name",
+          "Demo_Scheduled_Date"
+        ]
+      },
+      {
+        "stage": "Solution Demo",
+        "probability": 50,
+        "next_transition": "Submit RFP & Security Pack",
+        "mandatory_during_fields": [
+          "Amount",
+          "Closing_Date",
+          "HIPAA_Security_Attached"
+        ]
+      },
+      {
+        "stage": "RFP / Security Review",
+        "probability": 70,
+        "next_transition": "Issue Commercial Proposal",
+        "mandatory_during_fields": [
+          "Proposal_Sent_Date",
+          "Executive_Sponsor_Confirmed"
+        ]
+      },
+      {
+        "stage": "Proposal & Negotiation",
+        "probability": 85,
+        "next_transition": "Mark Closed Won",
+        "mandatory_during_fields": [
+          "Closing_Date",
+          "Amount",
+          "Implementation_Handoff_Note"
+        ]
+      },
+      {
+        "stage": "Common Transition (All Open Stages)",
+        "probability": 0,
+        "next_transition": "Mark Closed Lost",
+        "mandatory_during_fields": [
+          "Closed_Lost_Reason",
+          "Competitor"
+        ]
+      }
+    ]
+  }
+}

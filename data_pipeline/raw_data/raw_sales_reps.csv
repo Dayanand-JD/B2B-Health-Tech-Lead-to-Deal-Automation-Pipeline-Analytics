@@ -1,0 +1,11 @@
+Rep_ID,Rep_Name,Role,Region,Assigned_Tier,Annual_Quota_USD
+REP-001,Elena Rostova,Senior Enterprise SDR,East,Tier 1,1200000
+REP-002,Marcus Vance,Senior Enterprise SDR,West,Tier 1,1200000
+REP-003,Priya Nair,Enterprise AE,East,Tier 1,1800000
+REP-004,David Chen,Enterprise AE,West,Tier 1,1800000
+REP-005,Hannah Brooks,Commercial SDR,East,Tier 2/3,650000
+REP-006,Carlos Mendez,Commercial SDR,Central,Tier 2/3,650000
+REP-007,Rachel Green,Commercial SDR,West,Tier 2/3,650000
+REP-008,Samuel Okafor,Commercial AE,Central,Tier 2/3,950000
+REP-009,Laura Jenkins,Sales Ops Manager,National,Escalation,0
+REP-010,Vikram Malhotra,VP Sales,National,Executive,0

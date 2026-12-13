@@ -1,0 +1,111 @@
+// VantaCare Health Solutions - Zoho CRM & RevOps Star Schema ERD
+// Paste directly into https://dbdiagram.io to generate interactive ER Diagram
+
+Project VantaCare_RevOps_DW {
+  database_type: 'SQL Server'
+  Note: 'Single-direction 1:* Star Schema backing Zoho CRM Lead-to-Deal Automation & Power BI Pipeline Analytics'
+}
+
+Table Dim_Date {
+  Date_Key int [pk, note: 'YYYYMMDD surrogate key']
+  Full_Date date [not null]
+  Year int [not null]
+  Quarter varchar(4) [not null]
+  Year_Quarter varchar(10) [not null]
+  Month_Num int [not null]
+  Month_Name varchar(10) [not null]
+  Year_Month varchar(7) [not null]
+  Day_Of_Week varchar(10) [not null]
+  Is_Weekend bit [not null]
+}
+
+Table Dim_SalesRep {
+  Rep_ID varchar(20) [pk]
+  Rep_Name varchar(100) [not null]
+  Role varchar(60) [note: 'Senior Enterprise SDR, Enterprise AE, Commercial SDR, Commercial AE, Manager']
+  Region varchar(30) [note: 'East, West, Central, National']
+  Assigned_Tier varchar(30)
+  Annual_Quota_USD decimal(18,2)
+}
+
+Table Dim_Campaign {
+  Campaign_ID varchar(20) [pk]
+  Campaign_Name varchar(150) [not null]
+  UTM_Source varchar(50) [note: 'HIMSS/AHIP Event, Webinar, Organic Demo, LinkedIn Ads, Outbound']
+  Start_Date date
+  End_Date date
+  Spend_USD decimal(18,2)
+}
+
+Table Dim_Account {
+  Account_Key varchar(20) [pk]
+  Company_Name varchar(150) [unique, not null]
+  Payer_Segment varchar(60) [note: 'Medicare Advantage, Medicaid, Commercial, ACO/IDN']
+  Covered_Lives int
+  Lead_Tier varchar(20) [note: 'Tier 1 >=500K, Tier 2 100K-500K, Tier 3 <100K']
+  Region varchar(30)
+}
+
+Table Fact_Leads {
+  Lead_ID varchar(30) [pk]
+  Created_Date_Key int [ref: > Dim_Date.Date_Key]
+  Account_Key varchar(20) [ref: > Dim_Account.Account_Key]
+  Campaign_ID varchar(20) [ref: > Dim_Campaign.Campaign_ID]
+  Owner_Rep_ID varchar(20) [ref: > Dim_SalesRep.Rep_ID]
+  Created_Time datetime2 [not null]
+  Email_Clean varchar(150) [not null]
+  Payer_Segment varchar(60)
+  Lead_Tier varchar(20)
+  Buying_Role varchar(80)
+  UTM_Source varchar(50)
+  Demo_Requested bit
+  Content_Engaged bit
+  Lead_Score int [note: 'Zoho Scoring Rule output']
+  Lead_Status varchar(50)
+  Estimated_ACV decimal(18,2)
+  First_Response_Time datetime2
+  Speed_To_Lead_Hours decimal(10,2)
+  SLA_Breach_Flag bit [note: '1 if untouched > 24h']
+  Converted_Date datetime2
+  Is_MQL bit
+  Is_High_Intent_MQL bit
+  Is_SQL bit
+}
+
+Table Fact_Deals {
+  Deal_ID varchar(30) [pk]
+  Lead_ID varchar(30) [ref: - Fact_Leads.Lead_ID]
+  Account_Key varchar(20) [ref: > Dim_Account.Account_Key]
+  Campaign_ID varchar(20) [ref: > Dim_Campaign.Campaign_ID]
+  Owner_Rep_ID varchar(20) [ref: > Dim_SalesRep.Rep_ID]
+  Created_Date_Key int [ref: > Dim_Date.Date_Key]
+  Closing_Date_Key int [ref: > Dim_Date.Date_Key]
+  Deal_Name varchar(200)
+  Payer_Segment varchar(60)
+  Lead_Tier varchar(20)
+  Region varchar(30)
+  UTM_Source varchar(50)
+  Primary_Pain_Point varchar(100)
+  Stage varchar(60) [note: '6-Stage Zoho Deal Blueprint']
+  Stage_Probability_Pct int
+  Amount_ACV decimal(18,2)
+  Weighted_ACV decimal(18,2)
+  Sales_Cycle_Days int
+  HIPAA_Security_Attached bit
+  Closed_Lost_Reason varchar(80)
+  Competitor varchar(80)
+  Is_Closed bit
+  Is_Won bit
+  Is_Open bit
+}
+
+Table Fact_Activities {
+  Activity_ID varchar(30) [pk]
+  Activity_Date_Key int [ref: > Dim_Date.Date_Key]
+  Lead_ID varchar(30) [ref: > Fact_Leads.Lead_ID]
+  Deal_ID varchar(30) [ref: > Fact_Deals.Deal_ID, null]
+  Rep_ID varchar(20) [ref: > Dim_SalesRep.Rep_ID]
+  Activity_Type varchar(60)
+  Activity_Date datetime2
+  Outcome varchar(60)
+}

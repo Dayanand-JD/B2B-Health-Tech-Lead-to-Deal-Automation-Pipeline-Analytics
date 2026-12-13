@@ -1,0 +1,124 @@
+/*==============================================================================
+  VantaCare Health Solutions - Power BI Production DAX Measures (22 Measures)
+  Model: Single-direction 1:* Star Schema (Fact_Leads, Fact_Deals, Fact_Activities
+         connected to Dim_Date, Dim_Account, Dim_Campaign, Dim_SalesRep)
+==============================================================================*/
+
+-- ==================== 1. LEAD FUNNEL & CONVERSION ====================
+
+Total Clean Leads =
+COUNTROWS ( Fact_Leads )
+
+Total MQLs =
+CALCULATE ( COUNTROWS ( Fact_Leads ), Fact_Leads[Is_MQL] = 1 )
+
+High-Intent MQLs (70+ Pts) =
+CALCULATE ( COUNTROWS ( Fact_Leads ), Fact_Leads[Is_High_Intent_MQL] = 1 )
+
+Total SQLs =
+CALCULATE ( COUNTROWS ( Fact_Leads ), Fact_Leads[Is_SQL] = 1 )
+
+Lead-to-MQL Rate % =
+DIVIDE ( [Total MQLs], [Total Clean Leads], 0 )
+
+MQL-to-SQL Conversion % =
+DIVIDE ( [Total SQLs], [Total MQLs], 0 )
+
+-- ==================== 2. SPEED-TO-LEAD SLA GOVERNANCE ====================
+
+MQL SLA Breaches (>24h) =
+CALCULATE (
+    COUNTROWS ( Fact_Leads ),
+    Fact_Leads[Is_MQL] = 1,
+    Fact_Leads[SLA_Breach_Flag] = 1
+)
+
+SLA Breach Rate % =
+DIVIDE ( [MQL SLA Breaches (>24h)], [Total MQLs], 0 )
+
+SLA Compliance Rate % =
+1 - [SLA Breach Rate %]
+
+Median Speed-to-Lead (Hrs) =
+CALCULATE (
+    MEDIAN ( Fact_Leads[Speed_To_Lead_Hours] ),
+    Fact_Leads[Is_MQL] = 1,
+    NOT ISBLANK ( Fact_Leads[Speed_To_Lead_Hours] )
+)
+
+Avg Speed-to-Lead (Hrs) =
+CALCULATE (
+    AVERAGE ( Fact_Leads[Speed_To_Lead_Hours] ),
+    Fact_Leads[Is_MQL] = 1,
+    NOT ISBLANK ( Fact_Leads[Speed_To_Lead_Hours] )
+)
+
+-- ==================== 3. PIPELINE, WIN RATE & VELOCITY ====================
+
+Open Deals Count =
+CALCULATE ( COUNTROWS ( Fact_Deals ), Fact_Deals[Is_Open] = 1 )
+
+Open Pipeline ACV =
+CALCULATE ( SUM ( Fact_Deals[Amount_ACV] ), Fact_Deals[Is_Open] = 1 )
+
+Weighted Open Pipeline =
+CALCULATE ( SUM ( Fact_Deals[Weighted_ACV] ), Fact_Deals[Is_Open] = 1 )
+
+Closed Won ARR =
+CALCULATE ( SUM ( Fact_Deals[Amount_ACV] ), Fact_Deals[Is_Won] = 1 )
+
+Win Rate % =
+VAR WonDeals    = CALCULATE ( COUNTROWS ( Fact_Deals ), Fact_Deals[Is_Won] = 1 )
+VAR ClosedDeals = CALCULATE ( COUNTROWS ( Fact_Deals ), Fact_Deals[Is_Closed] = 1 )
+RETURN
+    DIVIDE ( WonDeals, ClosedDeals, 0 )
+
+Avg Won Deal Size (ACV) =
+CALCULATE ( AVERAGE ( Fact_Deals[Amount_ACV] ), Fact_Deals[Is_Won] = 1 )
+
+Avg Won Sales Cycle (Days) =
+CALCULATE ( AVERAGE ( Fact_Deals[Sales_Cycle_Days] ), Fact_Deals[Is_Won] = 1 )
+
+Pipeline Velocity ($ / Day) =
+DIVIDE (
+    [Open Deals Count] * [Avg Won Deal Size (ACV)] * [Win Rate %],
+    [Avg Won Sales Cycle (Days)],
+    0
+)
+
+Pipeline Velocity ($ / Month) =
+[Pipeline Velocity ($ / Day)] * 30
+
+-- ==================== 4. CHANNEL ATTRIBUTION & MARKETING ROI ====================
+
+Total Campaign Spend =
+SUM ( Dim_Campaign[Spend_USD] )
+
+Cost Per SQL ($) =
+DIVIDE ( [Total Campaign Spend], [Total SQLs], 0 )
+
+Closed Won ROI Multiple =
+DIVIDE ( [Closed Won ARR], [Total Campaign Spend], 0 )
+
+-- ==================== 5. WHAT-IF SIMULATOR (PAGE 3) ====================
+-- Prerequisite: Create Power BI Numeric Range Parameters:
+--   'Param MQL-to-SQL Lift %' (Min: 0, Max: 0.25, Increment: 0.01, Default: 0.05)
+--   'Param Additional SDRs'   (Min: 0, Max: 6, Increment: 1, Default: 2)
+--   'Param Cycle Reduction %' (Min: 0, Max: 0.25, Increment: 0.02, Default: 0.10)
+
+Simulated Incremental ARR =
+VAR BaseAnnualizedMQLs = [Total MQLs] * (12 / 21)
+VAR LiftPct            = SELECTEDVALUE ( 'Param MQL-to-SQL Lift %'[Param MQL-to-SQL Lift %], 0.05 )
+VAR ExtraSDRs          = SELECTEDVALUE ( 'Param Additional SDRs'[Param Additional SDRs], 2 )
+VAR ExtraSQLsFromLift  = BaseAnnualizedMQLs * LiftPct
+VAR ExtraSQLsFromSDRs  = ExtraSDRs * 48 -- Avg 48 qualified SQLs / SDR / Year
+RETURN
+    ( ExtraSQLsFromLift + ExtraSQLsFromSDRs ) * [Win Rate %] * [Avg Won Deal Size (ACV)]
+
+Simulated Pipeline Velocity ($ / Month) =
+VAR CycleCut = SELECTEDVALUE ( 'Param Cycle Reduction %'[Param Cycle Reduction %], 0.10 )
+VAR LiftPct  = SELECTEDVALUE ( 'Param MQL-to-SQL Lift %'[Param MQL-to-SQL Lift %], 0.05 )
+VAR NewCycle = [Avg Won Sales Cycle (Days)] * ( 1 - CycleCut )
+VAR NewOpps  = [Open Deals Count] * ( 1 + LiftPct )
+RETURN
+    DIVIDE ( NewOpps * [Avg Won Deal Size (ACV)] * [Win Rate %], NewCycle, 0 ) * 30
