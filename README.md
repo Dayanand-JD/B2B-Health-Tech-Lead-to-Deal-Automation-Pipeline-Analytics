@@ -1,6 +1,6 @@
 # B2B Health-Tech Lead-to-Deal Automation & Pipeline Analytics
 
-![Zoho CRM ] <img src="https://img.shields.io/badge/-Zoho-E42527?style=flat&logo=zoho&logoColor=white"/>
+ <img src="https://img.shields.io/badge/-Zoho-E42527?style=flat&logo=zoho&logoColor=white"/>
 ![SQL Server](https://img.shields.io/badge/Database-Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver)
 ![Power BI](https://img.shields.io/badge/BI-Power%20BI%20Desktop-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Domain](https://img.shields.io/badge/Domain-US%20Healthcare%20%7C%20Medicare%20Advantage-004F53?style=flat-square)
