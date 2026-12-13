@@ -1,5 +1,11 @@
 # B2B Health-Tech Lead-to-Deal Automation & Pipeline Analytics
 
+![Zoho CRM ] <img src="https://img.shields.io/badge/-Zoho-E42527?style=flat&logo=zoho&logoColor=white"/>
+![SQL Server](https://img.shields.io/badge/Database-Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver)
+![Power BI](https://img.shields.io/badge/BI-Power%20BI%20Desktop-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Domain](https://img.shields.io/badge/Domain-US%20Healthcare%20%7C%20Medicare%20Advantage-004F53?style=flat-square)
+
+
 An end-to-end **Business Analysis, Zoho CRM Sales Automation, and Revenue Operations (RevOps) Analytics** solution designed for **VantaCare Health Solutions**—a simulated US B2B healthcare SaaS vendor selling an enterprise Population Health & Care Management platform to Medicare Advantage, Medicaid, Commercial health plans, and ACOs/IDNs.
 
 ---
@@ -90,7 +96,7 @@ Implemented two event-driven **Zoho Workflow Rules** to enforce Speed-to-Lead di
 * **`WF-01` (Instant MQL Task & Alert):** Triggers when `Lead_Score >= 40` and `Lead_Status` updates to `MQL` → automatically creates a High-Priority Task (*"Initial Discovery Outreach"*, due in 24 hours) and dispatches an instant email/notification to the assigned SDR.
 * **`WF-02` (24-Hour Speed-to-Lead SLA Escalation):** Scheduled action 24 hours after `Created_Time` if `Lead_Status` remains `New / MQL` and `First_Response_Time` is blank → updates `SLA_Breach_Flag = True` and sends an escalation alert to the Sales Operations Manager.
 
-![Zoho CRM Workflow & SLA Escalation Rules](./zoho_crm_config/screenshots/04_zoho_workflow_sla_rules.png)
+![Zoho CRM Workflow & SLA Escalation Rules](./zoho_crm_config/screenshots/04_zoho_sla_workflow_rule.png)
 
 ### 5. 6-Stage Enterprise Deal Governance Blueprint
 Designed a published **Zoho CRM Deal Blueprint** (`Qualification → Discovery → Solution Demo → RFP / Security Review → Proposal & Negotiation → Closed Won / Closed Lost`) to prevent reps from skipping compliance or qualification gates:
