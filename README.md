@@ -106,7 +106,7 @@ Designed a published **Zoho CRM Deal Blueprint** (`Qualification → Discovery �
 * **Proposal → Closed Won:** Requires *Contract Signed Date*, *Final ACV*, and *Implementation Handoff Note* (auto-creates a Customer Success onboarding task).
 * **Common Transition (Any Open Stage → Closed Lost):** Enforces mandatory *Closed Lost Reason* and *Competitor* fields to power loss-attribution analytics.
 
-![Zoho CRM 6-Stage Deal Blueprint Canvas](./zoho_crm_config/screenshots/05_zoho_deal_blueprint_canvas.png)
+![Zoho CRM 6-Stage Deal Blueprint Canvas](./zoho_crm_config/screenshots/05_zoho_deal_blueprint_canvas.png.png)
 
 ### 6. Programmatic Zoho CRM v8 REST API & COQL Integration
 To demonstrate scalable sales automation beyond UI configuration, [`zoho_crm_config/zoho_api_lead_sync_sample.py`](./zoho_crm_config/zoho_api_lead_sync_sample.py) implements:
